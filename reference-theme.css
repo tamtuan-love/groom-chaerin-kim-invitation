@@ -78,7 +78,7 @@ h2 em { font-family: var(--serif); font-weight: 500; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .hero__actions .button { margin: 0; }
 .hero__actions .button--red { border: 0; border-radius: 99px; background: var(--paper); color: var(--red); }
-.hero__actions .button--outline { border-color: #fffaf4; border-radius: 99px; color: #fffaf4; }
+.hero__actions .button--outline { border-color: #fffaf4; border-radius: 99px; color: #fffaf4; transition: background-color .2s ease, border-color .2s ease, color .2s ease, box-shadow .2s ease; }
 .hero__actions .button--outline:hover { border-color: #fffaf4; background: #fffaf4; color: var(--red); box-shadow: 0 10px 22px #0003; }
 .hero .button--red:hover { transform: translateY(-2px); box-shadow: 0 10px 22px #0003; }
 .hero__scroll {
